@@ -9,7 +9,7 @@ This script will create below infrastructure
 ![](https://github.com/tanejavinay2000/aws_terraform/blob/master/vpc.png)
 
 ## Download Terraform and install it
-This is fairly easy and simple process. I am using windows however I did not install its windows version, infact I installed vagrant first and in one of the Unix virtual machine I installed terraform. Reason!!! nothing special just wanted to test vagrant as well.
+This is fairly easy and simple process. You can download it from [here](http://terraform.io/). I am using windows however I did not install its windows version, infact I installed vagrant first and in one of the Unix virtual machine I installed terraform. Reason!!! nothing special just wanted to test vagrant as well.
 
 ## Copy terraform scripts to one folder
 Create a folder where you want to setup your project, pull and copy these files from github in it. In same folder terraform will keep its state file to maintain your infra with changes in script.
